@@ -121,6 +121,7 @@ export default function Home() {
               <div className="pf-featured-links">
                 <a href={featured.link ?? "#"} target="_blank" rel="noopener noreferrer">whenwemeet.day <FiArrowUpRight aria-hidden="true" /></a>
                 {featured.appStore && <a href={featured.appStore} target="_blank" rel="noopener noreferrer">App Store <FiArrowUpRight aria-hidden="true" /></a>}
+                {featured.playStore && <a href={featured.playStore} target="_blank" rel="noopener noreferrer">Google Play <FiArrowUpRight aria-hidden="true" /></a>}
               </div>
             </div>
             <div className="pf-featured-shots">

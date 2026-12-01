@@ -175,7 +175,7 @@
       "type": "Web & App Service Project",
       "status": "운영중",
       "description": [
-        "커플, 가족, 팀이 달력 하나를 같이 쓰고 다 같이 비는 시간을 한눈에 찾는 서비스 (웹, iOS 출시, Android 출시 준비 중)",
+        "커플, 가족, 팀이 달력 하나를 같이 쓰고 다 같이 비는 시간을 한눈에 찾는 서비스 (웹, iOS, Android 출시)",
         "Next.js 16 웹, NestJS와 Prisma, MySQL API, Expo 앱 셸(웹뷰, 카카오와 Apple 네이티브 로그인, 푸시, 홈 화면 위젯)로 구성한 모노레포",
         "AI 비서 볼까: \"다음 주 금요일 7시 저녁 약속 잡아줘\"처럼 말하면 일정을 만들고 고치고 지움. 날짜 해석과 대상 찾기는 서버가 맡고, 실모델 평가를 통과해야 배포",
         "기념일 D-day, 같이 쓰는 할 일, 일정 알림과 주간 요약 푸시, 카카오톡 공유, 다른 캘린더 앱 연결(ICS)",
@@ -186,7 +186,8 @@
         "/images/projects/whenwemeet-1-calendar.png",
         "/images/projects/whenwemeet-2-free.png"
       ],
-      "appStore": "https://apps.apple.com/kr/app/id6832865813"
+      "appStore": "https://apps.apple.com/kr/app/id6832865813",
+      "playStore": "https://play.google.com/store/apps/details?id=day.whenwemeet.app"
     },
     {
       "title": "백틱(Backtick) — 개발자 블로그 플랫폼",
