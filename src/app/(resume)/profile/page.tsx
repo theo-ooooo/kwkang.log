@@ -68,7 +68,13 @@ export default function ResumePage() {
               <div>
                 <h3>{p.title} <span>{p.type}</span></h3>
                 <ul>{p.description.map((d) => <li key={d}>{strip(d)}</li>)}</ul>
-                {p.link && <p className="rs-link"><a href={p.link}>{p.link.replace(/^https?:\/\//, "")}</a></p>}
+                {p.link && (
+                  <p className="rs-link">
+                    <a href={p.link}>{p.link.replace(/^https?:\/\//, "")}</a>
+                    {p.appStore && <> · <a href={p.appStore}>App Store</a></>}
+                    {p.playStore && <> · <a href={p.playStore}>Google Play</a></>}
+                  </p>
+                )}
               </div>
             </article>
           ))}
